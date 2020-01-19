@@ -1,1 +1,1 @@
-Welcome to the php wiki!
+这个人很懒，首页什么也没有，请看右侧菜单
