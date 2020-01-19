@@ -87,7 +87,7 @@ $res = I::get(function () {
 
 ### 特殊情况
 
-当 `$mixed` 不为匿名函数，`$keyString` 为匿名函数时，等价于将 `$mixed` 传入匿名函数计算值
+当 `$mixed` 为数组，`$keyString` 为匿名函数时，等价于将 `$mixed` 传入匿名函数计算值
 
 ```php
 // $res 值为 2
